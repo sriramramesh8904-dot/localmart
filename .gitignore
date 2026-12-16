@@ -1,0 +1,26 @@
+# Dependencies & Build Artifacts
+frontend/node_modules/
+frontend/dist/
+backend/target/
+backend/maven/
+
+# Local Embedded Database
+backend/data/
+*.mv.db
+*.lock.db
+*.trace.db
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE Configs
+.idea/
+.vscode/
+*.iml
